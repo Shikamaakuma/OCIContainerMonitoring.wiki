@@ -2,7 +2,8 @@
 
 Location: Online  
 Attendees: schoekai, bamc, murm  
-Recorder: schoekai
+Recorder: schoekai  
+
 ## Meeting discussion points
 Review organisational topics
 
@@ -25,3 +26,17 @@ The solution should be built preferably with the use of standard services and op
 ## Next Meetings
 * Handover ZHAW Cluster: TBD
 * Status Meeting: TBD
+
+# Handover ZHAW Cluster 25.02.2024 16:00 - 17:00  
+Location: Online  
+Attendees: schoekai, murm  
+Recorder: schoekai  
+
+## Meeting discussion points  
+General Information around the OCI Cluster.
+
+## Resulting Tasks
+* Read through the Documentation in  k8s_oci
+
+## Next Meeting
+* Status Meeting: 08.03.2024
